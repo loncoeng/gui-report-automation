@@ -2,8 +2,9 @@
 
 [![test](https://github.com/loncoeng/gui-report-automation/actions/workflows/test.yml/badge.svg)](https://github.com/loncoeng/gui-report-automation/actions/workflows/test.yml)
 
-Scheduled automation that **borrows a long-running, human-owned Chrome session**
-on a Linux VM to produce a daily report — without storing any credentials.
+Scheduled automation that **borrows a long-running Chrome session that a person
+signed in to** on a Linux VM, and uses it to produce a daily report — without
+storing any credentials.
 
 It never launches its own browser. It reuses the operator's existing signed-in
 session, cookies and completed MFA as they are, and runs the whole chain —
